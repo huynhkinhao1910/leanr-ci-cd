@@ -13,5 +13,5 @@ func main() {
 }
 
 func health(w http.ResponseWriter, r *http.Request) {
-	fmt.Fprint(w, "OK")
+	fmt.Fprint(w, "opps")
 }
