@@ -11,8 +11,9 @@ jobs:
             - run: echo "Hello from job-a" >> note.txt
             - run: ls -la
             - uses: actions/upload-artifact@v4
-                with:
-                    name: note
+              with:
+                name: note
+                path: note.txt
 
     job-b:
         runs-on: ubuntu-latest
@@ -21,5 +22,6 @@ jobs:
             - uses: actions/download-artifact@v4
               with:
                   name: note
+                  path: note.txt
             - run: ls -la
             - run: cat note.txt
