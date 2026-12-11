@@ -6,7 +6,7 @@ on:
 
 jobs:
     test:
-        runs-on: ubuntu-lastest
+        runs-on: ubuntu-latest
         steps:
             - uses: actions/checkout@v4
             - uses: actions/setup-go@5
@@ -16,7 +16,7 @@ jobs:
             - run: go test -v ./...
 
     build:
-        runs-on: ubuntu-lastest
+        runs-on: ubuntu-latest
         steps:
             - uses: actions/checkout@v4
             - uses: actions/setup-go@5
