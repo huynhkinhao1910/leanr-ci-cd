@@ -22,6 +22,5 @@ jobs:
             - uses: actions/download-artifact@v4
               with:
                   name: note
-                  path: note.txt
             - run: ls -la
             - run: cat note.txt
